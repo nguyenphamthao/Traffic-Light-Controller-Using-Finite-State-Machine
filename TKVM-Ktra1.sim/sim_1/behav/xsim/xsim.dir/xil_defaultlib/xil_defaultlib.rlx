@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/HCMUT-TKVM/TKVM-Ktra1/TKVM-Ktra1.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+D:/HCMUT-TKVM/TKVM-Ktra1/TKVM-Ktra1.srcs/sim_1/new/tb_traffic_fsm.sv,1771836163,systemVerilog,,,,tb_traffic_fsm,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+D:/HCMUT-TKVM/TKVM-Ktra1/TKVM-Ktra1.srcs/sources_1/new/traffic_fsm.sv,1771834980,systemVerilog,,D:/HCMUT-TKVM/TKVM-Ktra1/TKVM-Ktra1.srcs/sim_1/new/tb_traffic_fsm.sv,,traffic_fsm,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
